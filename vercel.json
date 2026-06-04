@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/s/:code",
+      "destination": "https://ubpvpmfttyojkdohqkra.supabase.co/functions/v1/resolve-short-url?code=:code",
+      "permanent": false
+    }
+  ]
+}
